@@ -46,6 +46,7 @@
 | I want to… | Start here |
 | --- | --- |
 | Browse assistant prompts and import a template when ready | [Assistant examples](https://github.com/Famulor-SI/examples#browse-the-examples) |
+| Test appointment booking, tool failures, and phone-to-WhatsApp handoffs offline | [Voice Agent Test Cases](https://github.com/Famulor-SI/voice-agent-test-cases#run-the-examples) |
 | Use Famulor from Python | [Python SDK](https://github.com/Famulor-SI/famulor-python#authentication) |
 | Add Famulor tools to a Dify workflow | [Dify plugin](https://github.com/Famulor-SI/Famulor-Dify-Plugin#setup) |
 | Read call activity in Open WebUI | [Open WebUI tool](https://github.com/Famulor-SI/famulor-openwebui-tool#installation) |
