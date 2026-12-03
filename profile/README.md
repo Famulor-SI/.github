@@ -33,13 +33,23 @@
 | Tool | What it does | Start here |
 | --- | --- | --- |
 | **Famulor Skill** | Lets Claude Code, Codex, Cursor, Gemini CLI and OpenClaw build and improve your Famulor assistants. | [Famulor-Skill](https://github.com/Famulor-SI/Famulor-Skill) |
-| **MCP server** | Connects any MCP client to your workspace at `https://app.famulor.io/mcp`. | [Docs](https://docs.famulor.io/mcp/overview) |
-| **Cursor plugin** | Reads your assistants and conversation history in Cursor. | [famulor-mcp-plugin](https://github.com/Famulor-SI/famulor-mcp-plugin) |
+| **MCP server** | Connects any MCP client to your workspace at `https://app.famulor.io/mcp`. | [Famulor-MCP](https://github.com/Famulor-SI/Famulor-MCP#setup) |
+| **Cursor plugin** | Reads your assistants and conversation history in Cursor. | [famulor-mcp-plugin](https://github.com/Famulor-SI/Famulor-MCP-Plugin) |
 | **CLI** | Runs every REST API operation as a command: `npx famulor`. | [Docs](https://docs.famulor.io/cli/overview) |
 | **TypeScript SDK** | Calls the Famulor API from your code: `npm install famulor-sdk`. | [Docs](https://docs.famulor.io/sdk/overview) |
 | **REST API** | Manages assistants, calls, campaigns and conversations. | [API reference](https://docs.famulor.io/api-reference/introduction) |
 | **n8n and Zapier** | Start workflows from calls and messages. | [n8n](https://docs.famulor.io/automations/n8n) · [Zapier](https://docs.famulor.io/automations/zapier) |
-| **Famulor Marketplace** | Connectors and automation templates from app vendors and developers, reviewed by Famulor. Request a missing app or submit your own. | [famulor-marketplace](https://github.com/Famulor-SI/famulor-marketplace) |
+| **Famulor Marketplace** | Connectors and automation templates from app vendors and developers, reviewed by Famulor. Request a missing app or submit your own. | [famulor-marketplace](https://github.com/Famulor-SI/Famulor-Marketplace) |
+
+### Templates, SDKs and integrations
+
+| I want to… | Start here |
+| --- | --- |
+| Browse assistant prompts and import a template when ready | [Assistant examples](https://github.com/Famulor-SI/examples#browse-the-examples) |
+| Use Famulor from Python | [Python SDK](https://github.com/Famulor-SI/famulor-python#authentication) |
+| Add Famulor tools to a Dify workflow | [Dify plugin](https://github.com/Famulor-SI/Famulor-Dify-Plugin#setup) |
+| Read call activity in Open WebUI | [Open WebUI tool](https://github.com/Famulor-SI/famulor-openwebui-tool#installation) |
+| Build a flow with Node-RED | [Node-RED nodes](https://github.com/Famulor-SI/node-red-contrib-famulor#example-flows) |
 
 ### Quick start
 
