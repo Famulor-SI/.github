@@ -7,10 +7,10 @@
   </a>
 </p>
 
-<h3 align="center">AI phone agents that sound human</h3>
+<h3 align="center">AgentOS: One AI agent. Every channel.</h3>
 
 <p align="center">
-  Famulor answers calls, WhatsApp, web chat and email for your business.<br>
+  One Famulor assistant answers phone calls, WhatsApp, web chat and email for your business.<br>
   Your assistant books appointments, qualifies leads and hands over to your team when it matters.
 </p>
 
@@ -30,16 +30,39 @@
 
 ## Build with Famulor
 
-| Tool | What it does | Start here |
-| --- | --- | --- |
-| **Famulor Skill** | Lets Claude Code, Codex, Cursor, Gemini CLI and OpenClaw build and improve your Famulor assistants. | [Famulor-Skill](https://github.com/Famulor-SI/Famulor-Skill) |
-| **MCP server** | Connects any MCP client to your workspace at `https://app.famulor.io/mcp`. | [Docs](https://docs.famulor.io/mcp/overview) |
-| **Cursor plugin** | Reads your assistants and conversation history in Cursor. | [famulor-mcp-plugin](https://github.com/Famulor-SI/famulor-mcp-plugin) |
-| **CLI** | Runs every REST API operation as a command: `npx famulor`. | [Docs](https://docs.famulor.io/cli/overview) |
-| **TypeScript SDK** | Calls the Famulor API from your code: `npm install famulor-sdk`. | [Docs](https://docs.famulor.io/sdk/overview) |
-| **REST API** | Manages assistants, calls, campaigns and conversations. | [API reference](https://docs.famulor.io/api-reference/introduction) |
-| **n8n and Zapier** | Start workflows from calls and messages. | [n8n](https://docs.famulor.io/automations/n8n) · [Zapier](https://docs.famulor.io/automations/zapier) |
-| **Famulor Marketplace** | Connectors and automation templates from app vendors and developers, reviewed by Famulor. Request a missing app or submit your own. | [famulor-marketplace](https://github.com/Famulor-SI/famulor-marketplace) |
+**MCP server:** `https://app.famulor.io/mcp` · listed in the Official MCP Registry as `io.famulor/famulor-mcp` · [MCP docs](https://docs.famulor.io/mcp/overview)
+
+### SDKs & developer tools
+
+| Project | What it does |
+| --- | --- |
+| [Famulor-MCP](https://github.com/Famulor-SI/Famulor-MCP) | MCP server for ChatGPT, Claude, Cursor and every MCP client: assistants, calls, campaigns. |
+| [Famulor-Skill](https://github.com/Famulor-SI/Famulor-Skill) | Agent skill for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw to build and tune Famulor assistants. |
+| [Famulor-MCP-Plugin](https://github.com/Famulor-SI/Famulor-MCP-Plugin) | Cursor plugin: read assistants and conversation history. |
+| [famulor-python](https://github.com/Famulor-SI/famulor-python) | Python client for API v1. |
+| [famulor-ai-sdk](https://github.com/Famulor-SI/famulor-ai-sdk) | Famulor tools for the Vercel AI SDK (TypeScript). |
+| [langchain-famulor](https://github.com/Famulor-SI/langchain-famulor) | LangChain toolkit: assistants, calls, transcripts, leads, campaigns. |
+| CLI · TypeScript SDK · REST API | `npx famulor` · `npm install famulor-sdk` · [API reference](https://docs.famulor.io/api-reference/introduction) |
+
+### Integrations & plugins
+
+| Project | Platform |
+| --- | --- |
+| [Famulor-Dify-Plugin](https://github.com/Famulor-SI/Famulor-Dify-Plugin) | Dify plugin `famulor/famulor` |
+| [budibase-datasource-famulor](https://github.com/Famulor-SI/budibase-datasource-famulor) | Budibase datasource |
+| [node-red-contrib-famulor](https://github.com/Famulor-SI/node-red-contrib-famulor) | Node-RED nodes |
+| [famulor-openwebui-tool](https://github.com/Famulor-SI/famulor-openwebui-tool) | Open WebUI tool |
+| n8n · Zapier | [n8n](https://docs.famulor.io/automations/n8n) · [Zapier](https://docs.famulor.io/automations/zapier) |
+| [Famulor-Marketplace](https://github.com/Famulor-SI/Famulor-Marketplace) | Connectors and automation templates from app vendors, reviewed by Famulor |
+
+Community integrations for Activepieces, AutoGPT, Langflow, Nango, Automatisch, Cal.com, Typebot, Zulip and more are in review upstream.
+
+### Resources
+
+| Project | What it is |
+| --- | --- |
+| [examples](https://github.com/Famulor-SI/examples) | Importable assistant templates for voice, web chat, WhatsApp and email. |
+| [voice-agent-test-cases](https://github.com/Famulor-SI/voice-agent-test-cases) | Offline regression scenarios for voice agents (German and English). |
 
 ### Quick start
 
@@ -49,7 +72,9 @@ Give your coding agent the Famulor Skill:
 npx skills add Famulor-SI/Famulor-Skill --skill famulor-skill
 ```
 
-Then ask it to build an assistant, for example: *"Create a phone receptionist for my dental practice that books appointments."*
+Then ask it: *"Create a phone receptionist for my dental practice that books appointments."*
+
+[Start free on app.famulor.io](https://app.famulor.io/register) · [Docs](https://docs.famulor.io) · [www.famulor.io](https://www.famulor.io)
 
 ## Contact
 
